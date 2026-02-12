@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Root menu -->
+    <menuitem id="estate_menu_root" name="Real Estate"/>
+
+    <!-- First level -->
+    <menuitem id="estate_menu_properties"
+              name="Properties"
+              parent="estate_menu_root"/>
+
+    <!-- Action menu -->
+    <menuitem id="estate_menu_action_properties"
+              parent="estate_menu_properties"
+              action="action_estate_property"/>
+    
+    <menuitem id="estate_menu_types"
+          name="Property Types"
+          parent="estate_menu_root"
+          action="action_estate_property_type"/>
+    
+    <menuitem id="estate_menu_config"
+          name="Configuration"
+          parent="estate_menu_root"/>
+
+    <menuitem id="estate_menu_property_types"
+            name="Property Types"
+            parent="estate_menu_config"
+            action="action_estate_property_type"/>
+
+
+</odoo>
